@@ -1325,6 +1325,18 @@
       "category": "Productivity"
     },
     {
+      "name": "nonprofit-ai-adoption",
+      "source": {
+        "source": "local",
+        "path": "./plugins/nonprofit-skills/nonprofit-ai-adoption"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "nonprofit-data-privacy",
       "source": {
         "source": "local",
