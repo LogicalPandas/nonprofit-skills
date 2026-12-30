@@ -124,6 +124,16 @@ From least to most integrated:
 - **Insurance and indemnification** responsibilities.
 - **Reporting cadence** (financial reports the project must supply to the sponsor for the sponsor's
   own 990 and books).
+- **Project data for a proposed IRS schedule**: on December 29, 2026 Treasury and the IRS
+  [proposed rules](https://home.treasury.gov/news/press-releases/sb0722) that would
+  require sponsors to report each sponsored project on a new Form 990 Schedule P. As of
+  December 30, 2026 this is a proposal, not a final rule. As proposed, it would start with a short
+  set of items for 2026 tax years and full reporting for tax years beginning in 2027. A project
+  would be exempt if the sponsor both received and disbursed less than $50,000 for it in the year,
+  with projects run by the same organizer counted together. Sponsors can prepare now by having the
+  agreement require the project to supply its public names, organizers, start date, activities, any
+  countries where it works, and its money in and out. Confirm the rule's status before telling a
+  sponsor it must file.
 
 ## For advisors
 
@@ -149,6 +159,8 @@ Before either board votes or anyone signs:
       grant agreement and reporting), state the sponsor's discretion and control over funds, and
       include IP, donor-list, and exit terms.
 - [ ] The agreement and all materials say "fiscal sponsor," not "fiscal agent."
+- [ ] The sponsor has checked whether the proposed Schedule P reporting is final and what applies to
+      its tax year.
 - [ ] Charitable registration updates are listed for every state where either entity solicits.
 - [ ] Each entity that will cease to exist has a final Form 990 or 990-EZ with Schedule N on the
       timeline.
