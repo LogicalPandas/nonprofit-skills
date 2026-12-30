@@ -8,23 +8,23 @@
       "expected_output": "A phased search process starting with pre-search: a 5–7 member chartered committee with written decision rights, an opportunity-framed position profile, comp benchmarking before sourcing, then structured sourcing, interviews, references, offer within range, announcement and onboarding handoff, with counsel/tax advisor review of comp.",
       "assertions": [
         "Uses the pre-search / search / post-hire phases and starts with pre-search readiness before discussing candidates",
-        "Recommends a search committee of 5–7 rather than half the board, with voting members who are directors",
+        "Recommends a search committee of 5–7 instead of half the board, with only directors voting and any outside advisor (peer ED, funder, community stakeholder) as a non-voting member",
         "Calls for a written charter with decision rights: full board hires and approves comp range/profile; committee recommends at least two ranked finalists; chair is spokesperson and delivers the offer",
         "Recommends an opportunity-framed position profile (not a job description) with first-year outcomes, short must-haves and a published salary range",
         "Requires compensation benchmarking from Form 990 Schedule J peers and sector surveys before sourcing, approved via the rebuttable-presumption process with counsel or tax advisor review",
-        "Includes structured interviews with a calibrated rubric, on-list and back-channel references, and an announcement/onboarding handoff"
+        "Includes structured interviews with an anchored rubric calibrated on a practice candidate, on-list and back-channel references, and an announcement/onboarding handoff"
       ]
     },
     {
       "id": 2,
       "type": "varied",
       "prompt": "what should we pay our next ED? we're a $2M arts org in Tucson. board wants a number by next meeting",
-      "expected_output": "A comp benchmarking method: 8–15 Schedule J peers matched on mission, budget, geography and size, layered with current sector surveys, summarized in a benchmark memo with a recommended range and midpoint rationale, approved through the rebuttable-presumption process.",
+      "expected_output": "A comp benchmarking method: 8–15 Form 990 peers matched on mission, budget, geography and size (Schedule J where filed, Part VII or 990-EZ Part IV otherwise), layered with current sector surveys, summarized in a benchmark memo with a recommended range and midpoint rationale, approved through the rebuttable-presumption process.",
       "assertions": [
-        "Recommends pulling the latest Form 990 Schedule J filings for roughly 8–15 peers matched on mission area, budget size, geography and staff size from Candid/GuideStar or ProPublica, verifying each is the most recent year",
+        "Recommends 8–15 peers matched on mission area, budget size, geography and staff size from Candid search or ProPublica, and explains that peers whose ED earns $150,000 or less usually have no Schedule J, so Form 990 Part VII (or 990-EZ Part IV) must be used and those peers kept in the set",
         "Recommends layering sector compensation surveys for percentile context and confirming the current edition with the publisher",
         "Describes a comp benchmark memo with methodology, peer list with links, comparison table, and a recommended range with midpoint rationale",
-        "Explains approval by an independent, conflict-free body with documented comparability data recorded contemporaneously, and recommends counsel or tax advisor confirmation",
+        "Explains approval in advance by a conflict-free body using comparability data, with the record completed by the later of the next meeting or 60 days after final action, and recommends counsel or tax advisor confirmation",
         "Avoids asserting a specific salary figure from memory"
       ]
     },
@@ -35,9 +35,9 @@
       "expected_output": "Advises against single-finalist ratification without structure, insists on on-list and back-channel references and consented background checks, and requires any range exception to go back to the full board with rebuttable-presumption documentation and counsel review.",
       "assertions": [
         "Flags single-finalist syndrome and unstructured 'chemistry' evaluation as failure modes, recommending structured, rubric-scored evaluation and ideally at least two finalists",
-        "Insists on on-list and back-channel references using a structured guide, plus background checks on the finalist with written consent",
-        "States the chair should not exceed the approved range unilaterally — the exception must go back to the full board",
-        "Requires documenting the compensation decision under the rebuttable-presumption process (independent approval, comparability data, contemporaneous minutes)",
+        "Insists on on-list and back-channel references using a structured guide, plus a finalist background check with a stand-alone written notice and consent, and a copy of the report and rights summary before any rejection based on it",
+        "States the chair may negotiate only within the approved range; the exception goes back to the full board, with minutes showing who was present, who voted and any recusal, completed by the later of the next meeting or 60 days after final action",
+        "Requires the rebuttable-presumption steps before the offer (conflict-free advance approval, comparability data) and a recorded reason if the pay is above the range of the comparability data",
         "Recommends counsel or tax advisor review of the offer and comp documentation"
       ]
     }
