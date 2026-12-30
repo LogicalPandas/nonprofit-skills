@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Compensation and culture changes affect employment terms."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-30"
   author: nonprofit-skills-library
   version: '1.0'
 ---
@@ -29,26 +30,47 @@ workload, recognition, turnover diagnosis.
 
 ## Core Framework: The Nonprofit Burnout–Retention Loop
 
-Nonprofit turnover is driven less by pay alone than by a loop: **mission-driven overcommitment →
+Pay matters, and so does a loop that a raise alone will not break: **mission-driven overcommitment →
 chronic understaffing → role overload → burnout → turnover → higher overload on remaining staff →
-repeat.** An intervention that doesn't interrupt this loop (e.g., a single wellness perk) will not
-hold. Act at three levels:
+repeat.** Surveys disagree on which driver leads. Staff planning to leave cite workload first (59%),
+then unsupportive bosses (54%) and pay or benefits (53%)
+([SISR survey, 2024–2026](https://candid.org/blogs/nonprofit-staff-retention-reduce-workload/)), while
+nonprofit leaders name pay as the top reason people leave
+([Independent Sector, 2026](https://healthysector.org/workforce/)). Test pay against the
+organization's own exit and stay data before ruling it in or out. An intervention that doesn't
+interrupt this loop (e.g., a single wellness perk) will not hold. Act at three levels:
 
 1. **Individual — name the Maslach dimension before designing the fix.** Exhaustion needs
    workload/staffing relief; depersonalization/cynicism needs role clarity and reconnecting staff
    to mission impact; reduced accomplishment needs better outcome data and recognition tied to
    specific results.
-2. **Team — the manager is the retention lever.** The direct-manager relationship is the strongest
-   predictor of nonprofit staff retention, more than org-wide culture. Tools: stay interviews,
+2. **Team — the manager is a main retention lever.** The direct-manager relationship is one of
+   several important drivers, along with burnout, job satisfaction, and commitment to the organization,
+   and improving it takes manager time more than money. Tools: stay interviews,
    clear role scope so staff aren't silently absorbing departed colleagues' duties indefinitely,
    and explicit workload check-ins after any layoff, funding gap, or unfilled vacancy (when
    overload spikes and is least visible to leadership).
-3. **Organization — total rewards beyond cash.** Nonprofit levers: small equity adjustments (matter
-   more than raises alone), even modest benefits that signal long-term investment, flexibility
-   (remote/hybrid, compressed schedules, comp time for overtime-heavy program or event periods),
+3. **Organization — total rewards beyond cash.** Nonprofit levers: small targeted pay-equity
+   adjustments where across-the-board raises are out of reach, even modest benefits that signal
+   long-term investment, flexibility (remote/hybrid, compressed schedules, time off after heavy
+   program or event periods, within the overtime limits below),
    growth (cross-training, conferences, stretch assignments, certification support), and
    recognition that is specific, public, and tied to outcomes. Sequence structural fixes (staffing,
    role clarity, manager training) before cultural fixes (events, perks).
+
+**Overtime limits on flexibility.** Do not offer comp time in place of overtime pay to non-exempt
+staff. Under the federal Fair Labor Standards Act (FLSA), only
+[state and local government employers](https://www.law.cornell.edu/uscode/text/29/207) may do that;
+a private nonprofit generally must pay covered non-exempt staff at least 1.5 times their regular
+rate for hours over 40 in a workweek. Some nonprofit staff fall outside
+[FLSA coverage](https://www.dol.gov/agencies/whd/fact-sheets/14a-flsa-non-profits), but state overtime
+law may still apply, so confirm both before relying on that.
+
+- Non-exempt staff: move hours within the same workweek to stay at or under 40, or pay the overtime
+  and offer extra paid time off on top. Check state daily-overtime rules before setting 10-hour days.
+- Properly classified exempt staff: extra time off after a heavy period is allowed. Write the terms down.
+- Overtime already worked and "banked" as comp time: stop the practice and send it to `nonprofit-hr`
+  and an employment attorney to work out any back pay.
 
 ## Procedure
 
@@ -63,7 +85,7 @@ hold. Act at three levels:
 3. **Stay interviews.** Quarterly, by direct managers, prioritizing high-turnover roles.
 4. **Workload vs. headcount.** Map workload against approved headcount per team. Vacancies unfilled
    60+ days are an explicit retention risk needing a workaround (temp support, paused non-critical
-   work, interim redistribution with a sunset date), not a silent expectation.
+   work, interim redistribution with a sunset date and all added hours paid), not a silent expectation.
 5. **Diagnose burnout by dimension** and address staffing/workload first where exhaustion dominates.
 6. **Total-rewards menu** across the levers above, sized to the actual budget.
 7. **Re-measure** turnover at 6 and 12 months after any intervention so the board can see whether it
@@ -109,7 +131,10 @@ Before delivering a retention plan:
 - [ ] A baseline turnover number and the 6- and 12-month re-measure dates are named.
 - [ ] Any pay or benefit change is routed to `nonprofit-hr` and checked against personnel policy
       and employment terms (see supervision note).
-- [ ] Exit-interview data is reported in themes, without identifying individuals.
+- [ ] No plan item gives non-exempt staff comp time in place of overtime pay.
+- [ ] Exit- and stay-interview data is reported in themes, without identifying individuals. Any report of
+      harassment, discrimination, a safety hazard, or unpaid wages goes promptly to HR or the
+      designated complaint contact; do not promise full confidentiality or leave it in the theme log.
 
 ## For advisors
 
@@ -123,7 +148,8 @@ Before delivering a retention plan:
 
 - Treating "burnout" as one problem instead of diagnosing which Maslach dimension (exhaustion, cynicism, reduced accomplishment) is present, leading to a mismatched fix.
 - Backfilling every vacancy or departure without ever measuring or addressing the resulting overload on remaining staff, perpetuating the burnout–turnover loop.
-- Proposing recognition events or perks as the first and only intervention while ignoring workload and manager-relationship drivers, which are stronger predictors of retention.
+- Proposing recognition events or perks as the first and only intervention while ignoring workload and manager-relationship drivers.
 - No exit interview or stay interview process, so the same regrettable turnover pattern repeats without ever being named.
+- Offering comp time to non-exempt staff in place of overtime pay, which can create back-pay liability.
 - No turnover baseline or follow-up measurement, making it impossible to show the board whether a retention investment worked.
 - Conflating this skill's culture/workload scope with compensation benchmarking or formal HR policy work, which belongs in `nonprofit-hr`.
