@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Screening and onboarding volunteers touches background checks and duty of care."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-30"
   author: nonprofit-skills-library
   version: '1.0'
 ---
@@ -30,12 +31,54 @@ including volunteer program value reporting.
 
 Treat every engagement as a pipeline with six stages — mirroring donor moves management but for time instead of money. Deliverables and failure modes cluster by stage:
 
-1. **Plan** — Define the need before recruiting. For every open role, produce a **volunteer position description** (template below). Rule of thumb: if you can't write a position description, you aren't ready to recruit — this is the #1 failure mode (recruiting generically, then improvising roles on arrival, which drives early attrition).
-2. **Recruit** — Match the channel to the role. High-skill/pro bono roles (board-adjacent, finance, marketing) come from LinkedIn, VolunteerMatch, Catchafire, corporate skills-based volunteering programs, and personal asks. High-volume/low-skill/episodic roles (event day, sorting, mailing) come from corporate group volunteer days, university service programs, Idealist, JustServe, faith communities, and word-of-mouth from current volunteers (the single highest-converting channel — always ask current volunteers to refer one person). Track a recruitment funnel with explicit conversion rates: inquiries → applications → interviews → placements → active after 90 days. A funnel with high inquiries but low 90-day retention signals an onboarding problem, not a recruitment problem — diagnose the right stage before changing tactics.
-3. **Screen** — Match screening intensity to risk, not to organizational habit. Use a tiered model: Tier 1 (low-risk, one-time/event, supervised) = application only; Tier 2 (recurring, unsupervised contact with clients) = application + interview + 2 references; Tier 3 (unsupervised contact with minors, elderly, or vulnerable adults, or financial access) = application + interview + references + criminal background check (and in the US, a check against the sex offender registry) + fingerprinting where state law or funder/insurer requires it (confirm current state requirements and insurer terms before finalizing the policy). Document the screening tier decision for every role in a policy, not case-by-case — inconsistent screening is a top liability and insurance-audit finding.
-4. **Onboard** — Run orientation (mission, programs, policies, safety/emergency procedures, chain of command) separately from role-specific training (how to do the specific task). Give every volunteer a written handbook or one-pager covering: code of conduct, confidentiality expectations, attendance/no-show policy, dress code/ID badge, incident reporting process, and who to call with questions. Assign a first-shift buddy or mentor — first-shift experience is the single biggest predictor of a second shift.
-5. **Support & Schedule** — Choose a scheduling mechanism sized to volume: simple sign-up sheets or a shared calendar for small programs; a dedicated volunteer management system (e.g., Golden, VolunteerHub, Better Impact, Galaxy Digital, Civic Champs, or a CRM module; verify current vendor offerings, ownership, and pricing before recommending one) once you exceed roughly 50–75 active volunteers or need automated reminders, hour tracking, and reporting. Whatever the tool, build in automated shift reminders (24–48 hours ahead) and a simple no-show/cancellation protocol — most no-shows are preventable with a reminder, not a motivation problem.
+1. **Plan** — Define the need before recruiting. For every open role, produce a **volunteer position description** (template below). Rule of thumb: if you can't write a position description, you aren't ready to recruit — this is a common failure mode (recruiting generically, then improvising roles on arrival, which drives early attrition).
+2. **Recruit** — Match the channel to the role. High-skill/pro bono roles (board-adjacent, finance, marketing) come from LinkedIn, Idealist (which merged with VolunteerMatch in 2025; volunteer listings are now on idealist.org), Catchafire, corporate skills-based volunteering programs, and personal asks. High-volume/low-skill/episodic roles (event day, sorting, mailing) come from corporate group volunteer days, university service programs, Idealist, JustServe, faith communities, and word-of-mouth from current volunteers (often a strong channel, so always ask current volunteers to refer one person, and compare its conversion rate with your other channels). Track a recruitment funnel with explicit conversion rates: inquiries → applications → interviews → placements → active after 90 days. A funnel with high inquiries but low 90-day retention signals an onboarding problem, not a recruitment problem — diagnose the right stage before changing tactics.
+3. **Screen** — Match screening intensity to risk, not to organizational habit. Use a tiered model: Tier 1 (low-risk, one-time/event, supervised) = application only; Tier 2 (recurring, unsupervised contact with clients) = application + interview + 2 references; Tier 3 (unsupervised contact with minors, elderly, or vulnerable adults, or financial access) = application + interview + references + criminal background check (and in the US, a check against the sex offender registry) + fingerprinting where state law or funder/insurer requires it (confirm current state requirements and insurer terms before finalizing the policy). Document the screening tier decision for every role in a policy, not case-by-case — inconsistent screening creates liability and insurance problems. If an outside company runs the check, follow the federal steps in "US legal checks" below.
+4. **Onboard** — Run orientation (mission, programs, policies, safety/emergency procedures, chain of command) separately from role-specific training (how to do the specific task). Give every volunteer a written handbook or one-pager covering: code of conduct, confidentiality expectations, attendance/no-show policy, dress code/ID badge, incident reporting process, and who to call with questions. Assign a first-shift buddy or mentor — a poor first shift is a common reason people don't return.
+5. **Support & Schedule** — Choose a scheduling mechanism sized to volume: simple sign-up sheets or a shared calendar for small programs; a dedicated volunteer management system (e.g., Golden, VolunteerHub, Better Impact, Civic Champs, or a CRM module; Better Impact acquired Galaxy Digital, maker of Get Connected, in 2026; verify current vendor offerings, ownership, and pricing before recommending one) once you exceed roughly 50–75 active volunteers or need automated reminders, hour tracking, and reporting. Whatever the tool, build in automated shift reminders (24–48 hours ahead) and a simple no-show/cancellation protocol — fix reminders before you treat no-shows as a motivation problem.
 6. **Recognize & Retain** — Recognition must be layered, not a once-a-year banquet: (a) immediate/in-the-moment thanks after each shift, (b) milestone recognition tied to service hours or tenure (e.g., 25/100/500-hour pins or certificates), (c) an annual recognition event, and (d) meaningful-role recognition — publicly connecting a volunteer's specific contribution to a specific outcome, not generic gratitude. Track retention as a rate (active volunteers at month 12 ÷ volunteers onboarded 12 months ago) and diagnose drop-off points (post-first-shift, post-90-days, post-one-year) separately, because each has a different fix (first-shift = onboarding/buddy system; 90-day = role fit/supervisor relationship; one-year = burnout/recognition/growth opportunity).
+
+## US legal checks
+
+These are federal starting points. State law can be stricter, so confirm it before finalizing a policy.
+
+- **Background checks (FCRA).** When an outside company compiles the report, the Fair Credit
+  Reporting Act applies to reports used for "employment purposes," and
+  [FTC staff](https://www.ftc.gov/reports/40-years-experience-fair-credit-reporting-act-ftc-staff-report-summary-interpretations)
+  read that term to cover nonprofit volunteers. Some courts have read the law more narrowly, so
+  treat these steps as the safe default. Before ordering the report, give the volunteer a written
+  disclosure in a stand-alone document (never inside the application form) and get written
+  permission. Before turning someone away because of the report, give them a copy of it and "A
+  Summary of Your Rights Under the Fair Credit Reporting Act," with time to respond. Afterward, send
+  the adverse action notice. See the
+  [FTC and EEOC guide](https://www.ftc.gov/business-guidance/resources/background-checks-what-employers-need-know).
+- **Volunteer or employee (FLSA).** The Department of Labor's
+  [Fact Sheet #14A](https://www.dol.gov/agencies/whd/fact-sheets/14a-flsa-non-profits) says
+  volunteers serve freely, without expecting or receiving pay, and typically do not displace regular
+  employees. It also says people generally may not volunteer in a nonprofit's commercial activities,
+  such as a gift shop. Paid staff may volunteer for their own employer only freely, with no
+  expectation of pay, and for work that is not the same as or similar to their paid job. That test
+  covers exempt and non-exempt staff
+  ([Opinion Letter FLSA2026-12](https://www.dol.gov/sites/dolgov/files/WHD/opinion-letters/FLSA/FLSA2026-12.pdf),
+  September 7, 2026). Send stipends, staff who want to volunteer, and volunteers covering a paid job
+  to `nonprofit-hr` before scheduling anyone. For store shifts, also use `nonprofit-retail-staffing`.
+- **Liability (Volunteer Protection Act).** [42 U.S.C. 14503](https://www.law.cornell.edu/uscode/text/42/14503)
+  limits a volunteer's personal liability for harm caused while acting within the role. It does not
+  cover gross negligence, reckless or criminal misconduct, or harm caused while driving a vehicle
+  that requires a license or insurance. It does not protect the organization. Someone who receives
+  more than $500 a year in pay or other value, beyond reasonable expense reimbursement, is
+  [not a "volunteer"](https://www.law.cornell.edu/uscode/text/42/14505) under this law, and a state can
+  [opt out](https://www.law.cornell.edu/uscode/text/42/14502) for some in-state lawsuits. Never tell
+  volunteers they "can't be sued." Take insurance questions, including driving roles, to
+  `nonprofit-risk-management`.
+- **Mileage.** The charitable rate is 14 cents per mile for 2026 and 2027. It is set by statute, and
+  the higher business rate does not apply to volunteers
+  ([IRS Notice 2027-2](https://www.irs.gov/pub/irs-drop/n-27-02.pdf)). Volunteers may be able to deduct
+  unreimbursed gas and oil costs or the 14-cent rate, but never the value of their time
+  ([IRS Publication 526](https://www.irs.gov/publications/p526)). If you reimburse a flat rate above 14
+  cents, the excess can be taxable income to the volunteer
+  ([IRS information letter 2000-0031](https://www.irs.gov/pub/irs-wd/00-0031.pdf)). Check with your
+  accountant before setting that rate.
 
 ## Procedure
 
@@ -43,7 +86,8 @@ Treat every engagement as a pipeline with six stages — mirroring donor moves m
 2. Set a screening tier per role and put it in a written policy so intake staff apply it
    consistently.
 3. Build the application form: contact info, availability, skills/interests, emergency contact, and
-   consent for the screening tier of the roles applied for.
+   a notice of the screening tier for the roles applied for. Put the background-check disclosure and
+   written permission in a separate document (see "US legal checks").
 4. Onboarding sequence: pre-arrival welcome email → orientation → role-specific training → first
    shift with a buddy → 2-week check-in call.
 5. Pick a scheduling mechanism sized to volume (Stage 5) and set up automated reminders.
@@ -53,8 +97,12 @@ Treat every engagement as a pipeline with six stages — mirroring donor moves m
 8. For attrition: pull funnel numbers, find the stage where the drop concentrates, and apply that
    stage's fix rather than a blanket "do more recognition."
 9. To report program value, multiply volunteer hours by the current Independent Sector
-   value-of-volunteer-time rate for your state/year, and pair it with 2–3 outcome stories and a
-   capacity argument ("volunteers add the equivalent of X FTEs the budget doesn't cover") — dollar
+   [value-of-volunteer-time](https://independentsector.org/research/value-of-volunteer-time/) rate for
+   your state/year. The national figure is $36.14 per hour, an estimate based on preliminary 2025
+   data and released April 21, 2026; updates come out each April, so look it up. Label the total an
+   estimate, and don't report it as contribution revenue on Form 990
+   ([IRS instructions](https://www.irs.gov/pub/irs-pdf/i990.pdf), Part VIII, line 1). Pair it with 2–3
+   outcome stories and a capacity argument ("volunteers add the equivalent of X FTEs the budget doesn't cover") — dollar
    value alone invites a "just replace them with money" misread.
 
 ## Position Description Template
@@ -81,6 +129,10 @@ Before publishing a screening policy or role description:
       access, is Tier 3.
 - [ ] Background-check, registry, and fingerprinting steps match current state law and the
       insurer's or funder's requirements.
+- [ ] Background-check disclosure and permission are in a separate document, and someone owns the
+      steps required before turning a volunteer away because of a report.
+- [ ] No role has paid staff volunteering for work like their paid job, or volunteers replacing a
+      paid position, without `nonprofit-hr` review.
 - [ ] Each position description names a supervisor and a time commitment.
 - [ ] Any value-of-volunteer-time figure uses the current published rate for the right state and year.
 
@@ -91,7 +143,7 @@ Before publishing a screening policy or role description:
   structured → strategic and recommend the smallest change set that moves one stage.
 - Flag screening gaps (e.g., unsupervised access to minors with no background check) immediately as
   a risk-management issue and involve `nonprofit-risk-management`; don't wait for the engagement to
-  finish.
+  finish. Recommend pausing or supervising those shifts until each volunteer clears Tier 3.
 - When retention is the complaint, insist on funnel data first; prescribing a recognition event when
   the real leak is a broken first-shift experience is a common consulting failure.
 
