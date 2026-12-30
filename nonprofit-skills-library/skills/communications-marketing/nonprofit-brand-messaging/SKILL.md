@@ -7,6 +7,7 @@ metadata:
   supervision_note: "Internal voice and positioning work; a wrong draft costs an edit."
   date_added: "2026-09-07"
   date_added_source: "git:1860ed47a83901ff5e6d45abc4a2ef05be8fd4cd"
+  last_reviewed: "2026-12-30"
 ---
 
 # Nonprofit Brand Messaging
@@ -16,7 +17,8 @@ metadata:
 - This skill produces the reusable messaging foundation, not channel-specific execution. Channel
   skills cite this messaging house as their source of truth and should not redefine it:
   `nonprofit-storytelling` (beneficiary narratives), `nonprofit-annual-report` (report structure),
-  `nonprofit-social-media` (calendars and captions), `nonprofit-media-relations` (press materials),
+  `nonprofit-social-media` (calendars and captions), `nonprofit-email-newsletter` (newsletters),
+  `nonprofit-media-relations` (press materials),
   `nonprofit-donation-page-copy` (donation page copy).
 - Merger-driven unified messaging pairs with `nonprofit-mergers-fiscal-sponsorship`.
 - Inconsistent internal answers about positioning can be a strategy symptom; pair with
@@ -41,11 +43,13 @@ Keep every channel's language traceable to one messaging house:
   update is more measured; a volunteer recruitment post is more energetic) — write 3-5 voice
   adjectives, each with a "we sound like this / not like this" pair of example sentences.
 - **Boilerplate:** A standard 2-4 sentence "About [Org]" paragraph for press releases, grant cover
-  pages, and website footers, reviewed/updated at most annually so it doesn't drift out of sync with
-  actual program scope.
+  pages, and website footers, reviewed at least once a year and whenever programs change, so it
+  doesn't drift out of sync with actual program scope.
 - **Lexicon/terminology rules:** Approved and disallowed terms (e.g., "people experiencing
   homelessness" not "the homeless"; program-specific terms of art defined once) so language is
-  consistent and identity-respectful across every writer.
+  consistent and identity-respectful across every writer. Preferences differ by community (some
+  prefer identity-first terms, such as "autistic person"), so ask the people described and use the
+  terms they choose.
 
 One-page messaging guide skeleton:
 
@@ -71,7 +75,7 @@ LEXICON      Use: [ ]   Avoid: [ ]   Defined terms: [ ]
 2. Interview 5-8 stakeholders across roles (ED, program staff, board member, a donor, a beneficiary if
    appropriate) with a short structured protocol: "In your own words, what do we do and for whom?"
    "What makes us different from [named peer org]?" Divergent answers reveal where positioning is
-   unclear internally, which always precedes external inconsistency.
+   unclear internally, a common source of external inconsistency.
 3. Draft the positioning statement first — it's the hardest-fought sentence and everything else
    derives from it. Pressure-test it against 2-3 real peer/competitor organizations' positioning to
    confirm genuine differentiation, not generic mission language interchangeable with any nonprofit.
@@ -81,7 +85,8 @@ LEXICON      Use: [ ]   Avoid: [ ]   Defined terms: [ ]
    adjectives — adjectives alone ("authentic," "passionate") don't change agent or staff writing
    behavior; example pairs do.
 6. Draft boilerplate and lexicon list; circulate to program and development staff for terminology
-   accuracy (program staff often catch outdated or non-preferred population terminology).
+   accuracy (program staff often catch outdated or non-preferred population terminology), and check
+   population terms with people from the communities described.
 7. Package as a one-page (or short PDF) messaging guide staff can actually reference — a 40-page brand
    book with no summary page will not get used day-to-day.
 8. Roll out with a short training/walkthrough for staff and key volunteers, plus a note on where the
