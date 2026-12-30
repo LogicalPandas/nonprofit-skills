@@ -85,7 +85,8 @@ program description:
   2 CFR chapters. Read the NOFO and subaward terms for the rule that applies.
 - OMB published proposed revisions to 2 CFR 200 on May 29, 2026
   ([Federal Register 2026-10817](https://www.federalregister.gov/documents/2026/05/29/2026-10817/regulation-for-federal-financial-assistance)).
-  As of December 9, 2026 they are not final, and the current
+  They are not final. [Section 157 of the 2027 continuing appropriations law](https://www.congress.gov/statute-compilation/COMPS-18460)
+  bars OMB from issuing or finalizing them through March 19, 2027, and the current
   [eCFR text](https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200) still governs.
   Do not draft to proposed rules; confirm the status at use.
 - Reconcile the requested amount against the total project budget — clearly show what other
