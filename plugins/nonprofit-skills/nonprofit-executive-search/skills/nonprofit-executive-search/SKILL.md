@@ -5,7 +5,7 @@ license: MIT
 metadata:
   supervision: "expert-required"
   supervision_note: "Executive pay benchmarking is reported on the Form 990 and carries intermediate-sanctions risk."
-  last_reviewed: "2026-09-07"
+  last_reviewed: "2026-12-30"
   date_added: "2026-09-07"
   date_added_source: "git:34f6bfb6b4bc8cabe1683622f7fc16704d6a80b9"
 ---
@@ -26,7 +26,9 @@ without an outside search firm.
 
 ## Core Framework: BoardSource / TransitionGuides Executive Search Process
 
-Anchor every search to the three-phase model used by BoardSource and TransitionGuides:
+Anchor every search to the three-phase executive transition model used by BoardSource and
+TransitionGuides. Their materials call the phases Prepare, Pivot, and Thrive; this skill uses
+plainer labels:
 
 - **Pre-search** — organizational readiness (why now, what kind of leader, what has to be true
   before the new ED can succeed), search committee charter, position profile, compensation
@@ -91,8 +93,11 @@ a strong passive candidate want to raise their hand. Structure:
 5. **Nice-to-haves** — differentiators, kept clearly separate from must-haves so screeners do not
    silently upgrade them.
 6. **Compensation and location** — salary range (from the benchmark memo below), benefits summary,
-   and in-person/hybrid/remote expectations. Ranges published up front improve applicant pool
-   quality and reduce late-stage offer collapses.
+   and in-person/hybrid/remote expectations. Publish the range in every posting. Many states
+   require it, with employer-size thresholds and remote-work rules that differ. Washington, for
+   example, requires employers with 15 or more employees to post the range, a general description
+   of benefits, and other compensation, and it counts recruiting done through a third party such as
+   a search firm. Check the state labor agency for each state where the job could be performed.
 7. **How to apply and timeline** — application mechanics, close date, and target start date.
 
 ## Compensation Benchmarking
@@ -103,12 +108,20 @@ and credibility.
 
 - **Form 990 Schedule J** — the primary public source for nonprofit executive compensation. Pull
   the most recent 990s for 8-15 peer organizations matched on mission area, budget size (within
-  roughly 0.5x-2x), geography, and staff size, from GuideStar/Candid or ProPublica Nonprofit
-  Explorer (verify each filing is the latest available year). Extract base compensation, bonus/incentive, other reportable compensation, retirement
-  and deferred comp, and nontaxable benefits from Schedule J Part II for the CEO/ED and for
-  officers/key employees where the role is analogous.
-- **Sector compensation surveys** — layer on published surveys: GuideStar/Candid Nonprofit
-  Compensation Report, Chronicle of Philanthropy annual nonprofit executive compensation coverage,
+  roughly 0.5x-2x), geography, and staff size, from Candid search (which replaced GuideStar in 2026)
+  or ProPublica Nonprofit Explorer (verify each filing is the latest available year). Extract base
+  compensation, bonus/incentive, other reportable compensation, retirement and deferred comp, and
+  nontaxable benefits from Schedule J Part II for the CEO/ED and for officers/key employees where
+  the role is analogous.
+- **When a peer has no Schedule J** — this is common for small and mid-size organizations. A current
+  ED appears on Schedule J only if reportable plus other compensation is over $150,000 (a few
+  special cases also trigger it). Use Form 990 Part VII, Section A instead, which lists
+  current officers at any pay level, or Part IV of Form 990-EZ for smaller filers. Do not drop these
+  peers: a set limited to Schedule J filers skews the range high. Note in the memo which form each
+  number came from, since Part VII has no base/bonus breakdown.
+- **Sector compensation surveys** — layer on published sources: Candid Nonprofit Compensation
+  Report (built from 990 and 990-EZ data, so it overlaps your peer set), Chronicle of Philanthropy
+  annual nonprofit executive compensation coverage,
   and any subsector-specific survey (e.g., health, human services, arts, higher ed) the
   organization already has access to. Surveys give distributional context (25th/50th/75th
   percentile) that a small 990 peer set cannot. Confirm the current edition and availability of
@@ -118,13 +131,28 @@ and credibility.
   numbers, distributional context from the surveys, and a recommended range with midpoint
   rationale (e.g., "target the 60th percentile of peers because the org is on a growth trajectory
   and this role includes turnaround responsibility").
-- **IRS rebuttable-presumption process** — the compensation decision must be approved by an
-  independent body (typically full board or a compensation committee with no conflicts), rely on
-  documented comparability data (this memo), and be recorded contemporaneously. Cross-reference
-  `nonprofit-board-governance` for the mechanics of that vote and `nonprofit-form-990` for how the
+- **IRS rebuttable-presumption process** — optional, but it shifts the burden to the IRS to show
+  that pay is unreasonable. Under Treas. Reg. 53.4958-6 the full compensation package must be
+  approved in advance by the board or an authorized committee made up entirely of people without a
+  conflict, rely on comparability data gathered before the decision (this memo), and be documented
+  by the later of the body's next meeting or 60 days after final action. The record must show the
+  terms and approval date, who was present and who voted, the data used and how it was obtained,
+  what any conflicted member did, and the reason if pay falls outside the range of the data.
+  Organizations with under $1 million in annual gross receipts meet the data test with pay from three
+  comparable organizations in the same or similar communities. IRC 4958 covers public charities,
+  501(c)(4)s, and 501(c)(29)s; private foundations fall under different rules (IRC 4941), so send
+  them to counsel. Cross-reference `nonprofit-board-governance` for the mechanics of that vote and `nonprofit-form-990` for how the
   decision is disclosed on Form 990 Part VI. Verify current Form 990, Schedule J, and
   intermediate-sanctions requirements in the IRS instructions for the filing year, and have
   counsel or the organization's tax advisor confirm the process (see supervision note).
+- **Pay above $1 million or large severance** — IRC 4960 taxes the employer on pay over $1 million
+  and on excess parachute payments. For tax years beginning after December 31, 2025 it can reach any
+  employee, not only the five highest paid. IRS Notice 2026-36 gives interim rules until proposed
+  regulations are issued. Bring in tax counsel before agreeing to either.
+- **Do not ask candidates what they earn now** — many states bar asking about or relying on pay
+  history. Oregon, for example, bars asking before an offer and bars screening or setting pay on it.
+  Ask for salary expectations against the posted range, and give the search firm and reference
+  callers the same instruction. Check the law in each candidate's state.
 
 ## Sourcing Strategy
 
@@ -134,9 +162,12 @@ and credibility.
   adjacent organizations to invite to apply, not just to nominate), and referral asks from board
   members, funders, and peer EDs. Referrals should be tracked but not privileged — a nominated
   candidate still goes through the same rubric.
-- **Diversity of pool matters more than diversity of finalist** — set a pool composition goal at
-  the sourcing plan stage, not after the funnel has narrowed. If the pool at initial screening
-  does not reflect the community served, extend sourcing before advancing candidates.
+- **Diversity of pool matters more than diversity of finalist** — set an outreach goal at the
+  sourcing plan stage, not after the funnel has narrowed. If early outreach is not reaching people
+  from the community served, widen where and how you recruit before screening begins. Keep the goal on
+  outreach. Do not add, hold, or remove a candidate at any stage because of race, sex, or another
+  protected trait: the EEOC treats placement on or exclusion from a slate or pool on that basis as
+  unlawful under Title VII. Have employment counsel review any written diversity goal.
 - **Passive over active** — the strongest ED candidates are usually not job-hunting. Direct
   outreach from the committee chair or search firm to named leaders typically produces a better
   pool than posting alone.
@@ -185,8 +216,9 @@ Additional unbiased-hiring practices to build into the process:
   | 5 | Specific example with personal actions, a measurable result, and reflection on what they would change |
 - **Consistent question set** — every candidate at a given stage gets substantially the same
   core questions in the same order, so scores are comparable.
-- **Diverse interview panels** — mixed by tenure, role, lived experience, and demographic
-  identity to reduce single-lens filtering.
+- **Varied interview panels** — mix tenure, role, professional background, and relevant experience
+  to reduce single-lens filtering. Do not assign or exclude panelists by race, sex, or another
+  protected trait.
 
 ## Reference and Background Process
 
@@ -202,14 +234,28 @@ Additional unbiased-hiring practices to build into the process:
   only on the finalist(s), only with written candidate consent, and via a compliant third-party
   vendor. Confirm any adverse finding with the candidate before the committee acts on it — many
   are explainable or misidentifications.
+- **Follow the Fair Credit Reporting Act steps** whenever a vendor supplies the report:
+  1. Before ordering, give the candidate a written, stand-alone notice (not inside the application)
+     and get written permission.
+  2. Before rejecting the candidate over anything in the report, send a copy of the report and the
+     "Summary of Your Rights Under the Fair Credit Reporting Act," and allow time to respond.
+  3. If the decision stands, send the final adverse action notice with the vendor's contact details
+     and the candidate's right to dispute the report and get a free copy within 60 days.
+  Extra notices apply when an outside company interviews people about the candidate's character or
+  reputation, so ask counsel before a vendor or search firm runs references. State and city laws may
+  limit credit checks or set when criminal history can be considered. Ask no medical questions
+  before a conditional offer.
 
 ## Offer, Onboarding Handoff, and Announcement
 
 - **Offer letter framework** covers: title and reporting line (to the board, via the board
   chair), start date, base compensation, any bonus/incentive structure, benefits, retirement/
   deferred comp, PTO, relocation (if any), severance terms, at-will language (or contract term
-  where used), performance-review cadence and first-year goals reference, and the IRS-required
-  documentation that the compensation decision followed the rebuttable-presumption process.
+  where used), and performance-review cadence and first-year goals reference. Keep the
+  rebuttable-presumption record in the board minutes and comp file, not in the letter.
+- **Non-compete clauses** — the FTC's nationwide ban never took effect and was removed from federal
+  regulations in February 2026, so state law controls, and some states void or limit these clauses.
+  Have counsel check any clause you plan to offer, and ask finalists whether they are bound by one.
 - **Negotiate the range, not the ceiling** — the board chair (not the committee, not counsel
   alone) is the negotiating voice. Stay inside the pre-approved range from the comp memo; any
   request to exceed the range goes back to the full board, not resolved unilaterally by the chair.
@@ -228,19 +274,20 @@ Additional unbiased-hiring practices to build into the process:
    Deliverable: committee charter.
 2. **Profile** — write the position profile as an opportunity document with first-year outcomes.
    Deliverable: position profile.
-3. **Benchmark** compensation via Form 990 Schedule J peers and sector surveys; board approves range.
+3. **Benchmark** compensation via Form 990 peers (Schedule J, or Part VII where none was filed) and sector
+   surveys; board approves range.
    Deliverable: comp benchmark memo.
 4. **Source** through search firm (if engaged), posting channels, direct outreach, and referrals.
-   Deliverables: written sourcing plan with target-org list and pool composition goal; slate tracker.
+   Deliverables: written sourcing plan with target-org list and outreach goal; slate tracker.
 5. **Screen** using blinded resume review scored against the rubric; advance candidates as a cohort.
    Deliverable: calibrated scoring rubric with anchored score descriptions.
 6. **Interview** in structured rounds using behavioral + case + scenario questions and a
-   calibrated scoring rubric across a diverse panel. Deliverable: structured interview guide.
+   calibrated scoring rubric across a varied panel. Deliverable: structured interview guide.
 7. **Reference** with on-list and back-channel calls using a structured guide; run background
    checks on finalists only. Deliverable: reference-check guide tied to the same rubric.
 8. **Offer** — board chair delivers within the pre-approved comp range; document the rebuttable-
-   presumption process; escalate any range exception to the full board. Deliverable: offer letter
-   framework with rebuttable-presumption documentation.
+   presumption process; escalate any range exception to the full board. Deliverables: offer letter
+   framework; rebuttable-presumption record for the board file.
 9. **Announce** in the pre-sequenced order (staff → funders/partners → public). Deliverable:
    announcement plan and drafts (internal, funder, public).
 10. **Onboard handoff** — board chair cadence and first-year expectations set; hand off to
@@ -253,10 +300,14 @@ Before the offer is extended:
 - [ ] The full board (or a conflict-free compensation committee) approved the range and the final
       package; no member with a conflict voted.
 - [ ] The comp benchmark memo is in the file, with links to the 990s and survey editions cited.
-- [ ] Board minutes record the decision, the comparability data relied on, and the vote,
-      contemporaneously.
+- [ ] Board minutes are done, or assigned with a due date no later than the next meeting or 60 days
+      after final action, whichever is later. They record the terms, approval date, members present,
+      vote, comparability data and its source, and any recusal.
+- [ ] Every posting shows the pay range where state law requires it, and no one asked for pay history
+      where state law bars it.
 - [ ] The offer sits inside the approved range, or the exception went back to the full board.
-- [ ] Background-check consent is on file and any adverse finding was raised with the candidate.
+- [ ] The stand-alone background-check notice and written consent are on file, and any adverse finding
+      was raised with the candidate through the pre-adverse-action step.
 - [ ] Counsel or the tax advisor reviewed the offer letter and comp documentation (expert-required).
 
 ## Common Failure Modes
@@ -267,7 +318,7 @@ Before the offer is extended:
 - **No comp benchmark before candidates negotiate** — the board is now reacting to a candidate's
   number instead of anchoring on peer data; always benchmark before sourcing.
 - **Board doing unstructured "chemistry" interviews** — replace with structured rubric-scored
-  interviews across a diverse panel.
+  interviews across a varied panel.
 - **Decision rights unclear between committee and full board** — the search collapses at the
   finalist vote; put decision rights in the charter, not in oral tradition.
 - **Single-finalist syndrome** — presenting one name to the board is not a search, it is a

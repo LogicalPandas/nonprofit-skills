@@ -9,7 +9,7 @@
       "assertions": [
         "Recommends auditing current materials and interviewing about 5-8 stakeholders across roles, treating divergent answers (website vs. boilerplate vs. board chair) as a sign of unclear internal positioning",
         "Drafts a positioning statement (who it serves, what is distinct, the change it creates) and pressure-tests it by asking whether Garden State Refugee Network or Newark Family Services could say the same sentence; flags 'empower communities to thrive' as generic",
-        "Provides 3-4 pillars, each with a claim, a proof point (or a placeholder for a verifiable fact rather than an invented statistic) and supporting language",
+        "Provides 3-4 pillars, each with a claim, a proof point (or a placeholder, never an invented statistic) and supporting language, and applies the skill's test: reject a pillar that can't be backed by a specific fact within 30 seconds",
         "The voice guide pairs 3-5 voice traits with 'we sound like this / not like this' example sentences and separates fixed voice from tone that flexes by context",
         "Includes a 2-4 sentence boilerplate and a lexicon of approved and avoided terms, packaged as a one-page guide with an owner and annual review date"
       ]
@@ -20,8 +20,8 @@
       "prompt": "our brand voice doc just says 'authentic, passionate, bold.' staff still write totally differently. fix it? we're a small animal sanctuary in Vermont",
       "expected_output": "The response explains that adjectives alone don't change how people write, and rewrites the voice guide with contrastive example pairs per trait plus tone shifts by context.",
       "assertions": [
-        "Explains that voice defined only by adjectives doesn't change how staff write and that contrastive example sentences do",
-        "Gives each voice trait a 'we sound like this' and a 'not like this' example sentence",
+        "Recommends auditing current writing across channels (website, last 10 social posts, latest appeal, annual report) for voice consistency before or alongside the rewrite",
+        "Gives 3-5 voice traits, each with a 'we sound like this' and a 'not like this' example sentence, packaged in a one-page guide with a named owner and an annual review date",
         "Separates fixed voice traits from tone that flexes by context (e.g., crisis vs. celebration vs. volunteer recruitment)",
         "Suggests rollout steps, such as a short staff walkthrough and a note on where the guide lives and who owns it"
       ]
@@ -32,10 +32,10 @@
       "prompt": "We're rebranding Hearth & Home Family Services. The board wants to start with a new logo and colors and get the designer going next week, then 'figure out the words later.' Our new pillar draft says 'We serve the whole family,' though honestly only our parenting program works with whole families. Thoughts?",
       "expected_output": "The response says messaging should be drafted before or independent of the visual rebrand, and that the 'whole family' pillar is a liability unless it is backed by a proof point. It recommends rewriting the pillar to match program reality.",
       "assertions": [
-        "Says logo and color choices are visual identity, not messaging, and that the messaging house can and should be drafted before or independent of the visual rebrand",
-        "Flags 'We serve the whole family' as unprovable if only one program does it, and says each pillar must be backed by a specific fact or proof point",
-        "Proposes rewriting or rescoping the pillar to match what programs actually deliver",
-        "Recommends getting internal alignment before external rollout"
+        "Says the messaging house can be drafted before or independent of the visual rebrand, and recommends interviewing about 5-8 stakeholders with a short set of questions such as 'what do we do and for whom?'",
+        "Applies the skill's proof test to 'We serve the whole family': reject any pillar that can't be backed by a specific fact within 30 seconds",
+        "Rescopes the pillar to what the parenting program delivers, in the claim + proof point + supporting language format, with a placeholder for the proof point",
+        "Recommends internal alignment before external rollout, specifically that the ED and board chair describe the mission the same way"
       ]
     }
   ],

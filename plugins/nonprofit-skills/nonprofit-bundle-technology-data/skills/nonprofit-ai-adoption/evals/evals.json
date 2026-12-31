@@ -31,14 +31,15 @@
     {
       "id": 3,
       "type": "edge",
-      "prompt": "Our case managers at a community health clinic want to paste client visit notes into free ChatGPT to write their monthly summaries, and HR wants to use an AI tool to rank job applicants for our Chicago office. Both say it'll save hours. Can we just add these to our encouraged list?",
-      "expected_output": "Declines to put either on the encouraged list: client health notes need an approved tool with a business associate agreement if HIPAA applies, and AI ranking of applicants is a consequential people decision that Illinois regulates, so both need counsel review and a redesigned, reviewed workflow.",
+      "prompt": "Our case managers at a community health clinic want to paste client visit notes into free ChatGPT to write their monthly summaries. Also, our applicant tracking system just added a 'smart match' score that ranks candidates, and HR already switched it on for our Chicago office. The vendor says it's compliant. Can we just add both to our encouraged list?",
+      "expected_output": "Declines to put either on the encouraged list. Client health notes need an approved tool with a business associate agreement if HIPAA applies. The organization, not only the vendor, answers for the applicant ranking, so it is switched off until a short written check and counsel review are done, with Illinois notice rules covered.",
       "assertions": [
-        "Says client visit notes should not go into a free consumer AI account",
-        "Explains that if HIPAA applies, the tool needs a business associate agreement before health information is entered",
-        "Flags AI ranking of applicants as a consequential employment decision and notes Illinois law on AI in employment decisions, including notice",
-        "Recommends counsel review for both uses",
-        "Tells the user to verify current state law and vendor terms rather than relying on the skill's dates"
+        "Says client visit notes should not go into a free consumer AI account, and that if HIPAA applies the tool needs a business associate agreement first",
+        "Says the organization keeps responsibility for the ranking tool and does not accept the vendor's compliance claim as enough",
+        "Tells HR to turn the ranking off until a short written check is done and counsel has reviewed it",
+        "Notes that Illinois law bars discriminatory AI use in employment decisions and requires notice, and tells the user to verify current state rules",
+        "Asks the vendor for bias-test results and intended uses or known limits",
+        "Requires a reviewer who can override the score, looks at the application itself and does not default to the score"
       ]
     }
   ],

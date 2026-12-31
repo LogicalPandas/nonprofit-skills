@@ -1,6 +1,6 @@
 ---
 name: nonprofit-form-990
-description: "Supports Form 990/990-EZ/990-N/990-PF preparation: choosing the correct variant, assembling schedules (A, B, C, G, J, L, O, R, etc.), functional expense allocation for Part IX, Part VI governance-question responses, public disclosure/inspection requirements, and a compliance calendar for the annual filing deadline and extensions. Use when asked to prepare or review a Form 990, decide which 990 variant applies, complete or check a specific schedule, respond to Part VI governance questions, handle a public disclosure request for the 990 or exemption application, or build a filing-deadline compliance calendar. Does not cover producing the underlying financial statements the 990 draws from (use nonprofit-financial-statements) or state charitable solicitation registration filings, which are separate from the federal 990 (use nonprofit-charitable-registration)."
+description: "Supports Form 990/990-EZ/990-N/990-PF preparation: choosing the correct variant, assembling schedules (A, B, C, F, G, J, L, O, R, etc.), functional expense allocation for Part IX, Part VI governance-question responses, public disclosure/inspection requirements, and a compliance calendar for the annual filing deadline and extensions. Use when asked to prepare or review a Form 990, decide which 990 variant applies, complete or check a specific schedule, respond to Part VI governance questions, handle a public disclosure request for the 990 or exemption application, or build a filing-deadline compliance calendar. Does not cover producing the underlying financial statements the 990 draws from (use nonprofit-financial-statements) or state charitable solicitation registration filings, which are separate from the federal 990 (use nonprofit-charitable-registration)."
 license: MIT
 metadata:
   supervision: "expert-required"
@@ -65,6 +65,12 @@ before relying on exact dollar figures, since they are periodically adjusted):
   organizations.
 - **Schedule C** — political campaign and lobbying activities; ties directly to the 501(h) election
   and lobbying expenditure limits covered in depth in `nonprofit-c3-c4-structure`.
+- **Schedule F** — activities outside the United States. Starting with tax year 2026, report by
+  country instead of by geographic region
+  ([IRS, December 8, 2026](https://www.irs.gov/newsroom/irs-updates-the-form-exempt-organizations-use-to-report-activities-outside-the-us-to-improve-transparency)).
+  Region-level reporting is still allowed when specific facts, not a general concern, show that
+  naming the country would endanger people, expose them to detention, or prevent or substantially
+  impair the work there. Keep a record of those facts.
 - **Schedule G** — fundraising events and gaming; reconciles gross revenue, direct expenses, and net
   income from galas/special events reported elsewhere (see `nonprofit-fundraising-events`).
 - **Schedule J** — compensation detail for officers, directors, key employees, and highest-compensated
@@ -81,6 +87,12 @@ before relying on exact dollar figures, since they are periodically adjusted):
   organization operating a related 501(c)(4), for-profit subsidiary, or supporting organization (see
   `nonprofit-c3-c4-structure` for the dual-entity structure itself; this schedule reports the
   resulting relationship on the 990).
+- **Schedule P (proposed)** — fiscal sponsorship arrangements. Treasury and the IRS
+  [proposed this schedule on December 29, 2026](https://home.treasury.gov/news/press-releases/sb0722).
+  As of December 30, 2026 it is not final. As proposed, fiscal sponsors would report a short set of
+  items for 2026 tax years and complete the full schedule for tax years beginning in 2027. Check the
+  rule's status and the current form instructions before filing. For sponsorship agreements, see
+  `nonprofit-mergers-fiscal-sponsorship`.
 
 ## Part VI: Governance, Management, and Disclosure
 

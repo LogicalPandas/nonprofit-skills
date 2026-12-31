@@ -23,6 +23,7 @@ ChatGPT, Claude, Gemini and similar) on purpose rather than by accident. Concret
 - "How do we train staff, including people who are nervous about AI?"
 - "Can our case managers use AI to summarize client notes?"
 - "Our board asked what our AI guardrails are."
+- "Our applicant tracking system now ranks candidates. Can we turn that on?"
 
 **Boundaries — hand off instead of answering here:**
 - Donor privacy policy, PCI scope, data-sharing agreements or a breach → `nonprofit-data-privacy`.
@@ -49,6 +50,16 @@ questions: What do you already use AI for? What repetitive writing or sorting ea
 worries you about it? Record the answers. Typical findings: personal free accounts used for work
 email drafts, some pasting of sensitive text nobody flagged, and a few people who refuse to touch
 it. All three shape the policy.
+
+Then list the tools, including AI features inside software you already own (the donor database,
+applicant tracking system, case management, Microsoft 365). Ask each system's administrator. A
+spreadsheet is enough:
+
+| Tool or feature | Owner | Used for | Data it touches | Affects a decision about a person? |
+|---|---|---|---|---|
+
+Update it when a tool is added or a vendor turns on a new feature, and check it at each policy
+review. Any "yes" in the last column goes through "If AI touches decisions about people" below.
 
 ### 2. Choose approved tools by how they treat your data
 
@@ -96,7 +107,7 @@ separate how-to. Use these sections:
    - Letting AI make or rank decisions about people — hiring, discipline, eligibility for
      services, housing selection, scholarship awards — rather than assist a person who decides
      and documents why. Some states now regulate AI in employment and other consequential
-     decisions (see the verification list below); route any such use to counsel.
+     decisions (see "If AI touches decisions about people"); route any such use to counsel.
    - Presenting AI output as a quote, statistic, citation or legal/tax conclusion without checking
      the source.
    - Impersonating a real person's voice, likeness or signature.
@@ -117,6 +128,46 @@ separate how-to. Use these sections:
 Adopt it the way other staff policies are adopted at that organization (usually the executive
 director, sometimes the board for policy-level approval). It sits alongside, not inside, the
 privacy policy.
+
+### If AI touches decisions about people
+
+The default is still off limits: AI doesn't make or rank decisions about people. Use this section when
+a tool you already own does it anyway, or when leadership wants to consider an exception. It covers
+hiring, discipline, housing, service eligibility, scholarships and similar decisions.
+
+**Buying the tool doesn't move the responsibility to the vendor.** Several state laws put duties on the
+organization using the tool. A score or ranking can count even when a person makes the final call.
+
+Turn the feature off, or keep it off, until the owner answers these on half a page and counsel reviews
+the answers:
+
+1. What decision does it affect, and does it score, rank, recommend or screen people out?
+2. Whose data does it use, and where does the data come from?
+3. What bias testing has been done, by whom and when? Could any input, such as ZIP code, stand in for
+   race or another protected trait?
+4. Who can override it? That person needs training, the underlying records and real authority, and must
+   not simply accept the score.
+5. How are people told before it is used, and how do they get an explanation, correct wrong data and
+   ask a person to reconsider?
+6. What records are kept, and for how long?
+
+If the answers aren't good enough, don't use it. If leadership approves it, record who approved it,
+the conditions and a recheck date.
+
+**Ask the vendor for**, in the contract where possible: intended uses and known limits; bias-test
+results; which data goes in and whether it trains the vendor's models; notice before AI features are
+added or changed; and cooperation with audits and complaints. If a vendor won't answer, leave the
+feature off. Contract terms: `nonprofit-vendor-facilities`. Data terms: `nonprofit-data-privacy`.
+
+**State examples (checked 2026-12-30; not a full list).** Check every state where you employ people,
+recruit or serve clients.
+
+| State | What it means |
+|---|---|
+| Colorado | From January 1, 2027, [SB 26-189](https://leg.colorado.gov/bills/SB26-189) covers tools that materially influence decisions on employment, housing, education, health care, lending, insurance and public benefits. Give notice before use. Within 30 days of an adverse outcome, explain the decision and the tool's role. Offer data correction and, where commercially reasonable, human review. Keep records at least 3 years. Some exemptions apply. |
+| Illinois | Since January 1, 2026, [employers](https://www.ilga.gov/Legislation/publicacts/view/103-0804) may not use AI that has a discriminatory effect in employment decisions, or ZIP codes as a stand-in for protected classes, and must give notice of AI use. The state [proposed detailed notice rules](https://www.ilsos.gov/content/dam/departments/index/register/volume50/register_volume50_51.pdf) on December 18, 2026; they were not final when checked. |
+| California | Employers with 5 or more employees, including most nonprofits, are covered by [rules on automated decisions in employment](https://calcivilrights.ca.gov/wp-content/uploads/sites/32/2025/06/Final-Text-regulations-automated-employment-decision-systems.pdf) and must keep the related records 4 years. Religious nonprofits are generally excluded. From July 1, 2027, [SB 947](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB947) bars relying only on an automated system to discipline or fire someone. |
+| Connecticut | Since October 1, 2026, using such a tool is [no defense to an employment discrimination complaint](https://www.cga.ct.gov/2026/SUM/PDF/2026SUM00015-R02SB-00005-SUM.PDF). Written notice before an employment decision is required for tools deployed on or after October 1, 2027. |
 
 ### 4. Pick the first two or three tasks
 
@@ -187,6 +238,11 @@ At 30 days, for each pilot: keep, change or stop, using the measure you set. Mov
 to spot-check review only if errors were rare and caught. At 6 months, review the whole policy:
 tools, vendor terms, new state laws, incidents, and what staff are actually doing.
 
+Give the board a one-page update at least once a year: what's on the tool list, which tools affect
+decisions about people and who approved them, incidents, training completed and what changes next.
+Report more often if any tool affects decisions about people. Assign it to an existing committee, such
+as audit, risk or governance. Most small organizations don't need a separate AI council.
+
 ## For Advisors: Running an AI Start-Up Engagement
 
 - Scope it in weeks, not months: listening round, tool and permissions check, draft policy, two or
@@ -206,16 +262,10 @@ These change. Re-check at the source before the policy is adopted or reviewed:
 - **Vendor training and data terms** — Microsoft's enterprise data protection page for Copilot;
   OpenAI's business data and "how your data is used" pages; each other vendor's current terms.
   Microsoft renamed Microsoft 365 Copilot to Microsoft Copilot; plan names shift often.
-- **State AI laws on consequential decisions** — Illinois amended its Human Rights Act (HB 3773,
-  effective January 1, 2026) to bar employer AI use that has a discriminatory effect in hiring,
-  discipline and other employment decisions and to require notice of such use. Colorado replaced
-  its 2024 AI Act with SB 26-189 (https://leg.colorado.gov/bills/sb26-189), effective January 1,
-  2027. It covers automated tools that materially influence decisions about employment, housing,
-  education, health care, lending, insurance and public benefits, so it can reach client services
-  as well as hiring. Final rules take effect January 14, 2027, and the attorney general has said
-  enforcement won't begin until mid-April 2027. A pause in enforcement doesn't change the
-  effective date. Check every state where the organization employs people or serves clients; this
-  skill does not track all states.
+- **State AI laws on consequential decisions** — start with the state table above. Colorado's final
+  rules take effect January 14, 2027, and the attorney general has said enforcement won't begin until
+  mid-April 2027. A pause in enforcement doesn't change the January 1 effective date. Check whether
+  Illinois has adopted its proposed notice rules.
 - **HIPAA** — HHS cloud computing guidance on business associate agreements.
 - **Copyright** — the U.S. Copyright Office's January 2025 report says purely AI-generated
   material isn't copyrightable and prompts alone aren't enough human control; human-authored
@@ -235,4 +285,6 @@ employment decisions, health information, client records or recordings need coun
   boring, reviewable one.
 - "Review" that means skimming the AI's summary instead of checking the source record.
 - Training once at launch and never again; no prompt page, no champions, no office hours.
+- Leaving out AI features that a vendor switched on inside software you already own.
+- Assuming the vendor is responsible when its tool screens out applicants or clients.
 - No owner or review date, so the approved-tool list goes stale within a year.
