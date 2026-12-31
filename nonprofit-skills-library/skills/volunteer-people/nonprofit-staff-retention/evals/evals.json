@@ -5,13 +5,13 @@
       "id": 1,
       "type": "core",
       "prompt": "I'm ED of Bridgeway Youth Services, a $3M youth shelter and outreach org in Spokane with 42 staff. We lost 14 people in the last 12 months, mostly youth care workers on overnight shifts, and 2 positions have been empty for 4 months. No raise budget this year — the county contract is flat. How do I figure out what's going on and build a retention plan?",
-      "expected_output": "A diagnostic-first retention plan: baseline regrettable turnover, exit and stay interviews, a workload vs. headcount map addressing long vacancies, burnout diagnosed by dimension, structural fixes before perks, non-cash total rewards, and 6/12-month re-measurement.",
+      "expected_output": "A diagnostic-first retention plan: baseline regrettable turnover, exit and stay interviews, a workload vs. headcount map addressing long vacancies, burnout diagnosed by dimension, structural fixes before perks, non-cash total rewards that keep overtime paid in cash for non-exempt staff, and 6/12-month re-measurement.",
       "assertions": [
         "Starts by baselining 12–24 months of departures by role, tenure and department, classified as regrettable vs. non-regrettable",
         "Recommends exit interviews conducted by someone other than the direct manager, and quarterly stay interviews by managers prioritizing high-turnover roles",
         "Flags the 4-month vacancies as an explicit retention risk requiring a workaround (temp support, paused work, interim redistribution with a sunset date)",
         "Diagnoses burnout by dimension (exhaustion, cynicism/depersonalization, reduced accomplishment) and matches fixes to each",
-        "Sequences structural fixes (staffing, role clarity, manager practices) before cultural fixes like events or perks, and offers non-cash levers such as flexibility, comp time, growth or specific recognition",
+        "Sequences structural fixes (staffing, role clarity, manager practices) before cultural fixes, and does not offer the overnight youth care workers comp time in place of overtime pay: says overtime for non-exempt staff is paid, with flexibility limited to moving hours within the same workweek or extra paid time off on top",
         "Sets turnover re-measurement at 6 and 12 months and routes any pay/benefit changes to HR"
       ]
     },
@@ -19,12 +19,12 @@
       "id": 2,
       "type": "varied",
       "prompt": "my program team is fried. two of them said they 'don't see the point anymore' and one is just exhausted. any ideas that aren't a pizza party",
-      "expected_output": "Distinguishes the burnout dimensions present (cynicism vs. exhaustion), proposes targeted manager-level interventions for each, and recommends stay interviews and workload checks rather than perks.",
+      "expected_output": "Names the burnout dimension behind each comment (cynicism vs. exhaustion), proposes a targeted fix for each, has the direct manager run short stay interviews that check for absorbed duties, and handles any serious complaint outside the theme log.",
       "assertions": [
-        "Distinguishes cynicism/depersonalization ('don't see the point') from exhaustion and proposes different fixes for each",
+        "Names the Maslach dimension for each comment (cynicism/depersonalization for 'don't see the point', exhaustion for the third person) before proposing a different fix for each",
         "For cynicism, suggests role clarity and reconnecting staff to mission impact or outcome data; for exhaustion, workload/staffing relief",
-        "Positions the direct manager as the key retention lever and suggests stay-interview style questions, including whether staff are carrying someone else's duties",
-        "Explicitly deprioritizes perks/events in favor of structural fixes"
+        "Has the direct manager run a 15-20 minute stay interview that asks whether anything on the person's plate used to belong to someone else, and repeats it quarterly",
+        "Tells the manager to log stay-interview themes, not quotes, and to send any harassment, discrimination, safety or unpaid-wage report promptly to HR or the complaint contact"
       ]
     },
     {
@@ -35,8 +35,8 @@
       "assertions": [
         "Routes salary bands, compensation benchmarking and pay equity to the HR skill rather than building them here",
         "Routes morale during the upcoming merger to the change management skill, noting retention work picks up once the organization stabilizes",
-        "Recommends verifying whether pay is the driver through exit/stay interview themes rather than assuming, distinguishing compensation from workload/manager drivers",
-        "Offers non-cash retention levers or diagnostic steps that remain in scope",
+        "Treats the $8K gap as a possible real driver to test against coded exit and stay interview themes (such as workload, manager, pay/benefits, growth), without claiming that pay is minor in nonprofit turnover",
+        "Offers in-scope next steps that include a regrettable-turnover baseline and a re-check at 6 and 12 months",
         "Notes pay or benefit changes must be checked against personnel policy and employment terms"
       ]
     }
